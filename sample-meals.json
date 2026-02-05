@@ -1,0 +1,95 @@
+[
+  {
+    "dish_name": "Grilled Chicken Salad",
+    "source": "recipe_source_1",
+    "serving_size": "1 bowl",
+    "calories": 350,
+    "protein": 30,
+    "carbohydrates": 20,
+    "fats": 15,
+    "ingredients": [
+      "Chicken breast (200g)",
+      "Mixed greens (100g)",
+      "Cherry tomatoes (50g)",
+      "Olive oil (1 tbsp)",
+      "Lemon juice (1 tbsp)"
+    ],
+    "recipe": [
+      "Season chicken breast with salt and pepper",
+      "Grill chicken for 6-7 minutes per side",
+      "Let chicken rest, then slice",
+      "Wash and dry mixed greens",
+      "Halve cherry tomatoes",
+      "Combine greens, tomatoes, and chicken",
+      "Drizzle with olive oil and lemon juice",
+      "Toss and serve"
+    ],
+    "image": {
+      "s3Key": "meals/grilled-chicken-salad.jpg"
+    },
+    "measures": ["cup", "bowl", "serving"],
+    "default_measure": "bowl"
+  },
+  {
+    "dish_name": "Vegetable Stir Fry",
+    "source": "recipe_source_2",
+    "serving_size": "1 plate",
+    "calories": 280,
+    "protein": 12,
+    "carbohydrates": 35,
+    "fats": 10,
+    "ingredients": [
+      "Broccoli (150g)",
+      "Carrots (100g)",
+      "Bell peppers (100g)",
+      "Soy sauce (2 tbsp)",
+      "Garlic (2 cloves)",
+      "Ginger (1 tsp)"
+    ],
+    "recipe": [
+      "Cut vegetables into bite-sized pieces",
+      "Heat oil in a wok or large pan",
+      "Add garlic and ginger, stir for 30 seconds",
+      "Add vegetables and stir-fry for 5-7 minutes",
+      "Add soy sauce and continue cooking for 2 minutes",
+      "Serve hot"
+    ],
+    "image": {
+      "s3Key": "meals/vegetable-stir-fry.jpg"
+    },
+    "measures": ["plate", "serving", "cup"],
+    "default_measure": "plate"
+  },
+  {
+    "dish_name": "Quinoa Bowl",
+    "source": "recipe_source_1",
+    "serving_size": "1 bowl",
+    "calories": 420,
+    "protein": 15,
+    "carbohydrates": 65,
+    "fats": 12,
+    "ingredients": [
+      "Quinoa (1 cup cooked)",
+      "Black beans (100g)",
+      "Avocado (1/2)",
+      "Corn (50g)",
+      "Cilantro (2 tbsp)",
+      "Lime juice (1 tbsp)"
+    ],
+    "recipe": [
+      "Cook quinoa according to package instructions",
+      "Drain and rinse black beans",
+      "Dice avocado",
+      "Mix quinoa with black beans and corn",
+      "Top with avocado and cilantro",
+      "Drizzle with lime juice",
+      "Serve"
+    ],
+    "image": {
+      "s3Key": "meals/quinoa-bowl.jpg"
+    },
+    "measures": ["bowl", "serving"],
+    "default_measure": "bowl"
+  }
+]
+
